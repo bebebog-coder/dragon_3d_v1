@@ -1,0 +1,10 @@
+/* Simple mobile layout */
+html,body{height:100%;margin:0;background:#87ceeb;overflow:hidden;-webkit-user-select:none;user-select:none;}
+#game{display:block;background:linear-gradient(#87ceeb,#cfeefe);touch-action:none;}
+#ui{position:fixed;left:0;top:0;right:0;bottom:0;pointer-events:none;}
+#leftPad{position:absolute;left:12px;bottom:18px;width:140px;height:140px;pointer-events:auto;}
+#joystickBase{width:100%;height:100%;border-radius:50%;background:rgba(0,0,0,0.14);display:flex;align-items:center;justify-content:center;}
+#joystickKnob{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.9);transform:translate(0,0);box-shadow:0 4px 10px rgba(0,0,0,0.3);}
+#rightPad{position:absolute;right:12px;bottom:18px;width:120px;pointer-events:auto;display:flex;flex-direction:column;align-items:center;gap:10px;}
+.action{width:120px;height:48px;border-radius:10px;border:none;background:#ff7043;color:white;font-weight:700;font-size:16px;box-shadow:0 6px 12px rgba(0,0,0,0.2)}
+#meter{color:#fff;font-weight:700;text-shadow:0 2px 4px rgba(0,0,0,0.4);margin-top:6px}

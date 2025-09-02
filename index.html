@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>Dragon Style - Mobile Prototype</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<!-- UI: joystick (left), buttons (right) -->
+<div id="ui">
+  <div id="leftPad">
+    <div id="joystickBase"><div id="joystickKnob"></div></div>
+  </div>
+  <div id="rightPad">
+    <button id="btnJump" class="action">점프/날기</button>
+    <button id="btnAttack" class="action">공격</button>
+    <div id="meter">원기옥: <span id="genki">0</span>/3</div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
